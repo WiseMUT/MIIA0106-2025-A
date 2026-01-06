@@ -1,0 +1,137 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\6811130062\\LAB8.1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C82953BD-6A2B-4068-9C13-ED2A3BE295BC}|..\\LAB8.5\\LAB8.5.vcxproj|D:\\6811130062\\LAB8.5\\LAB8.5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61DF6D6A-9DBC-4B67-8D61-9E68BFA7881A}|..\\LAB8.7\\LAB8.7.vcxproj|D:\\6811130062\\LAB8.7\\LAB8.7.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FACE9DC5-B8A3-44A5-8BE7-2E280607069A}|..\\LAB8.4\\LAB8.4.vcxproj|D:\\6811130062\\LAB8.4\\LAB8.4.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F7717EAD-E5AC-4C72-8A51-1990421A782F}|..\\LAB8.6\\LAB8.6.vcxproj|D:\\6811130062\\LAB8.6\\LAB8.6.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A17075A-67E0-4649-8D10-17F2505C3323}|..\\LAB8.3\\LAB8.3.vcxproj|D:\\6811130062\\LAB8.3\\LAB8.3.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDF27943-7028-43E8-B722-640158157586}|..\\LAB8.2\\LAB8.2.vcxproj|D:\\6811130062\\LAB8.2\\LAB8.2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{80F132D7-1FCB-45DB-94AE-E0351B06F956}|LAB8.1.vcxproj|D:\\6811130062\\LAB8.1\\LAB8.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{80F132D7-1FCB-45DB-94AE-E0351B06F956}|LAB8.1.vcxproj|solutionrelative:LAB8.1.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LAB8.7.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.7\\LAB8.7.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.7\\LAB8.7.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.7\\LAB8.7.cpp",
+              "RelativeToolTip": "..\\LAB8.7\\LAB8.7.cpp",
+              "ViewState": "AQIAAAIAAAAAAAAAAADwv0QAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T09:02:25.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LAB8.6.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.6\\LAB8.6.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.6\\LAB8.6.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.6\\LAB8.6.cpp",
+              "RelativeToolTip": "..\\LAB8.6\\LAB8.6.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:36:08.105Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LAB8.5.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.5\\LAB8.5.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.5\\LAB8.5.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.5\\LAB8.5.cpp",
+              "RelativeToolTip": "..\\LAB8.5\\LAB8.5.cpp",
+              "ViewState": "AQIAADMAAAAAAAAAAAAUwEYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:30:09.369Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LAB8.4.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.4\\LAB8.4.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.4\\LAB8.4.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.4\\LAB8.4.cpp",
+              "RelativeToolTip": "..\\LAB8.4\\LAB8.4.cpp",
+              "ViewState": "AQIAAAwAAAAAAAAAAADwvz8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:27:03.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LAB8.3.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.3\\LAB8.3.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.3\\LAB8.3.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.3\\LAB8.3.cpp",
+              "RelativeToolTip": "..\\LAB8.3\\LAB8.3.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABwAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:24:31.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LAB8.2.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.2\\LAB8.2.cpp",
+              "RelativeDocumentMoniker": "..\\LAB8.2\\LAB8.2.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.2\\LAB8.2.cpp",
+              "RelativeToolTip": "..\\LAB8.2\\LAB8.2.cpp",
+              "ViewState": "AQIAAAgAAAAAAAAAAAAkwC4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:21:56.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LAB8.1.cpp",
+              "DocumentMoniker": "D:\\6811130062\\LAB8.1\\LAB8.1.cpp",
+              "RelativeDocumentMoniker": "LAB8.1.cpp",
+              "ToolTip": "D:\\6811130062\\LAB8.1\\LAB8.1.cpp",
+              "RelativeToolTip": "LAB8.1.cpp",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABsAAAArAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-01-06T08:11:51.464Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
